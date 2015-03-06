@@ -13,4 +13,4 @@
 1. git pull
 2. 檢查`.env`是否具備`.env.example`所有欄位，並補上缺漏項目
 3. 更新專案：`composer update`
-4. 更新資料表結構：`php artisan migrate:refresh`
+4. 更新資料表結構：`php artisan migrate`（或使用`php artisan migrate:refresh`重建資料表結構）
