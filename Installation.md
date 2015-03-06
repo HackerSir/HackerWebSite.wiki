@@ -5,7 +5,7 @@
 2. 建立資料庫
 2. 設定：將`.env.example`複製為`.env`並進行資料庫、郵件等設定
 3. 安裝專案：`composer install`
-4. 自動設置資料表結構：`php artisan migrate:install`
+4. 自動設置資料表結構：`php artisan migrate:install`，然後`php artisan migrate`
 
 ## 更新
 （無法順利更新時，才需進行2~4步）
