@@ -1,5 +1,15 @@
 # Installation
 
+## 環境需求
+- PHP >= 5.4
+- Mcrypt PHP Extension
+- OpenSSL PHP Extension
+- Mbstring PHP Extension
+
+並請確保以下指令可用
+- `php`
+- `composer`
+
 ## 第一次部署
 1. git clone 本專案
 2. 建立資料庫
