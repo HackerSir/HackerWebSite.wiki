@@ -7,6 +7,8 @@
 | /User/listUser      | Admin  | NID      | json(UserList)   | 列出用戶               |
 | /User/getUserData   | Admin  | NID      | json(UserData)   | 取得用戶資料           |
 | /User/pairNID       | Admin  | NID, CID | json(Success)    | NID及卡號配對          |
+| /User/getNID        | Admin  | CID      | json(NID)        | 取得對應的NID          |
+| /User/getCID        | Admin  | NID      | json(CID)        | 取得對應的CID          |
 
 
 ## 活動管理 (包含社課)
