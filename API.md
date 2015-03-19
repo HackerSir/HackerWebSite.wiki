@@ -25,23 +25,23 @@ Should be exist in each api method
 ## 使用者資料
 | URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
 | ------------------- | -------- | -------------------------------- | ----------------------|
-| /API/list-users     | 　       | (NID, Name, Grade)/(Failed) 　    | 列出用戶               |
-| /API/pair-nid       | NID, CID | (Success)/(Failed)               | NID及卡號配對          |
-| /API/get-nid        | CID      | (NID)/(Failed)                   | 取得對應的NID          |
-| /API/get-cid        | NID      | (CID)/(Failed)                   | 取得對應的CID          |
+| /api/list-users     | 　       | (NID, Name, Grade)/(Failed) 　    | 列出用戶               |
+| /api/pair-nid       | NID, CID | (Success)/(Failed)               | NID及卡號配對          |
+| /api/get-nid        | CID      | (NID)/(Failed)                   | 取得對應的NID          |
+| /api/get-cid        | NID      | (CID)/(Failed)                   | 取得對應的CID          |
 
 
 ## 活動管理 (包含社課)
 | URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
 | --------------------------- | -------- | ------------------------------------- | ----------------------|
-| /API/list-event             |          | (Time, Name, EID)/(Failed)            | 列出活動               |
-| /API/get-event-data         | EID      | (Time, Name, Category, Work)/(Failed) | 取得活動資料           |
-| /API/get-event-participant  | EID      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
+| /api/list-event             |          | (Time, Name, EID)/(Failed)            | 列出活動               |
+| /api/get-event-data         | EID      | (Time, Name, Category, Work)/(Failed) | 取得活動資料           |
+| /api/get-event-participant  | EID      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
 
 ## 活動簽到
 | URL                 |   Argv               |   Return              |      Description      |
 | ------------------- | -------------------- | --------------------- | ----------------------|
-| /API/check-in       | EventParticipantList | (Success)/(Failed)    | 簽到                  |
+| /api/check-in       | EventParticipantList | (Success)/(Failed)    | 簽到                  |
 
 
 
