@@ -13,7 +13,7 @@
 ## 使用者資料
 | URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
 | ------------------- | -------- | -------------------------------- | ----------------------|
-| /API/list-users     | X        | (NID, Name, Grade)/(Failed)      | 列出用戶               |
+| /API/list-users     | 　       | (NID, Name, Grade)/(Failed) 　    | 列出用戶               |
 | /API/pair-nid       | NID, CID | (Success)/(Failed)               | NID及卡號配對          |
 | /API/get-nid        | CID      | (NID)/(Failed)                   | 取得對應的NID          |
 | /API/get-cid        | NID      | (CID)/(Failed)                   | 取得對應的CID          |
@@ -27,10 +27,9 @@
 | /API/get-event-participant  | EID      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
 
 ## 活動簽到
-| URL                 |   Argv   |   Return         |      Description      |
-| ------------------- | -------- | ---------------- | ----------------------|
-| /API/check-in       | CID      | json(Success)    | 簽到                  |
-| /API/check-out      | CID      | json(Success)    | 簽退(預留)             |
+| URL                 |   Argv               |   Return              |      Description      |
+| ------------------- | -------------------- | --------------------- | ----------------------|
+| /API/check-in       | EventParticipantList | (Success)/(Failed)    | 簽到                  |
 
 
 
@@ -38,7 +37,7 @@
 
 ## 已廢棄 (總之下面這邊先當作沒看到)
 | URL                         |  Perm  |   Argv   |   Return         |      Description      |
-| --------------------------- |:-----: | -------- | ---------------- | ----------------------|
+| --------------------------- | :----: | -------- | ---------------- | ----------------------|
 | /User/addUser               | Admin  | NID      | json(Success)    | 新增用戶               |
 | /User/editUser              | Admin  | NID      | json(Success)    | 更新用戶               |
 | /User/delUser               | Admin  | NID      | json(Success)    | 刪除用戶               |
@@ -46,3 +45,4 @@
 | /Event/addEvent             | Admin  | EID      | json(Success)    | 新增活動               |
 | /Event/editEvent            | Admin  | EID      | json(Success)    | 更新活動               |
 | /Event/delEvent             | Admin  | EID      | json(Success)    | 刪除活動               |
+| /API/check-out              | Admin  | CID      | json(Success)    | 簽退(預留)             |
