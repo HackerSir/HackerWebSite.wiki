@@ -1,4 +1,5 @@
-## Basic Json Response Format (Should be exist in each api method)
+## Basic Json Response Format 
+Should be exist in each api method
 ```
 {
     "status": int (reference to the following table)
