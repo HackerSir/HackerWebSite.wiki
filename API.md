@@ -1,36 +1,36 @@
 ## Status Code (In Json)
-| Code      |        Description      |
-| :-------: | ----------------------- |
-| 0         | 
-| 0         | 
-| 0         | 
-| 0         | 
-| 0         | 
-| 0         | 
-| 0         | 
-| 0         | 
+| Code      |        Description                            |
+| :-------: | --------------------------------------------- |
+| 0         | Success                                       |
+| 1         | Permission Denied (Wrong Token?)              |
+| 2         | Arguments Error (Too many, less or Not Equal) |
+| 3         | Check In/Out Failed (Not Member or No NID)    |
+| 4         | Pair Failed (Same NID/CID or Not Member)      |
+| 5         | Data Not Found (Not Member or no event)       |
+| -1        | No Respone (Server is busy?)                  |
+
 
 ## 使用者資料
-| URL                 |  Perm  |   Argv   |   Return         |      Description      |
-| ------------------- |:-----: | -------- | ---------------- | ----------------------|
-| /API/list-users     | Admin  | NID      | json(UserList)   | 列出用戶               |
-| /API/pair-nid       | Admin  | NID, CID | json(Success)    | NID及卡號配對          |
-| /API/getNID        | Admin  | CID      | json(NID)        | 取得對應的NID          |
-| /API/getCID        | Admin  | NID      | json(CID)        | 取得對應的CID          |
+| URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
+| ------------------- | -------- | -------------------------------- | ----------------------|
+| /API/list-users     | X        | (NID, Name, Grade)/(Failed)      | 列出用戶               |
+| /API/pair-nid       | NID, CID | (Success)/(Failed)               | NID及卡號配對          |
+| /API/get-nid        | CID      | (NID)/(Failed)                   | 取得對應的NID          |
+| /API/get-cid        | NID      | (CID)/(Failed)                   | 取得對應的CID          |
 
 
 ## 活動管理 (包含社課)
-| URL                         |  Perm  |   Argv   |   Return          |      Description      |
-| --------------------------- |:-----: | -------- | ----------------- | ----------------------|
-| /API/listEvent            | None   |          | json(EventList)   | 列出活動               |
-| /API/getEventData         | None   | EID      | json(EventData)   | 取得活動資料           |
-| /API/getEventParticipant  | Admin  | EID      | json(Participant) | 取得活動參與者列表      |
+| URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
+| --------------------------- | -------- | ------------------------------------- | ----------------------|
+| /API/list-event             |          | (Time, Name, EID)/(Failed)            | 列出活動               |
+| /API/get-event-data         | EID      | (Time, Name, Category, Work)/(Failed) | 取得活動資料           |
+| /API/get-event-participant  | EID      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
 
 ## 活動簽到
-| URL                         |  Perm  |   Argv   |   Return         |      Description      |
-| --------------------------- |:-----: | -------- | ---------------- | ----------------------|
-| /API/CheckIn              | None   | CID      | json(Success)    | 簽到                  |
-| /API/CheckOut             | None   | CID      | json(Success)    | 簽退(預留)             |
+| URL                 |   Argv   |   Return         |      Description      |
+| ------------------- | -------- | ---------------- | ----------------------|
+| /API/check-in       | CID      | json(Success)    | 簽到                  |
+| /API/check-out      | CID      | json(Success)    | 簽退(預留)             |
 
 
 
