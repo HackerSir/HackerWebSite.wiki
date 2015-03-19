@@ -4,7 +4,9 @@ Should be exist in each api method
 {
     "status": int (reference to the following table)
     "message": string (if status code cannot explain status in detail, here is more detail message)
-    ...(other information returned by each api)...
+    ...
+    (other information returned by each api)
+    ...
 }
 ```
 
