@@ -25,7 +25,7 @@ Should be exist in each api method
 ## 使用者資料
 | URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
 | ------------------- | -------- | -------------------------------- | ----------------------|
-| /api/list-users     | 　       | (NID, Name, Grade)/(Failed) 　    | 列出用戶               |
+| /api/list-users     | 　       | (NID, CID)/(Failed) 　    | 列出用戶               |
 | /api/pair-nid       | NID, CID | (Success)/(Failed)               | NID及卡號配對          |
 | /api/get-nid        | CID      | (NID)/(Failed)                   | 取得對應的NID          |
 | /api/get-cid        | NID      | (CID)/(Failed)                   | 取得對應的CID          |
