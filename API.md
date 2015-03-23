@@ -44,6 +44,9 @@ Should be exist in each api method
 | /api/check-in       | EventParticipantList | (Success)/(Failed)    | 簽到                  |
 
 
+## 投票系統
+| URL                 |   Argv               |   Return              |      Description      |
+| ------------------- | -------------------- | --------------------- | ----------------------|
 
 ***
 
