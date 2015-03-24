@@ -47,7 +47,7 @@ Should be exist in each api method
 ## 投票系統
 | URL                 |   Argv               |   Return              |      Description      |
 | ------------------- | -------------------- | --------------------- | ----------------------|
-
+| /api/vote           | NID, Option          | (Success)/(Failed)    | 投票 (考慮中)          |
 ***
 
 ## 已廢棄 (總之下面這邊先當作沒看到)
