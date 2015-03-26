@@ -1,0 +1,49 @@
+# 會員系統
+* users
+    * ID（INT(10)、AI、PK）
+    * NID（VARCHAR(8)）
+    * email（VARCHAR）
+    * password（VARCHAR(60)）
+    * name（VARCHAR(20)）
+    * nickname（VARCHAR(20)）
+    * job（VARCHAR(20)）
+    * grade（VARCHAR(20)）
+    * group_id（INT(10)）
+    * remember_token（VARCHAR(100)）
+    * confirm_code（VARCHAR(64)）
+    * confirm_at（timestamp）
+    * register_ip（VARCHAR(40)）
+    * register_at（timestamp）
+    * lastlogin_ip（VARCHAR(40)）
+    * lastlogin_at（timestamp）
+    * Laravel timestamps（create_at、update_at）
+* password_resets
+    * email（VARCHAR）
+    * token（VARCHAR）
+    * Laravel timestamps（create_at、update_at）
+* groups
+    * ID（INT(10)、AI、PK）
+    * name（VARCHAR(20)）
+    * title（VARCHAR(20)）
+    * Laravel timestamps（create_at、update_at）
+* courses
+    * ID（INT(10)、AI、PK）
+    * time（timestamp）
+    * subject（VARCHAR(100)）
+    * lecturer（VARCHAR(100)）
+    * Laravel timestamps（create_at、update_at）
+* signins
+    * ID（INT(10)、AI、PK）
+    * card_id（INT(10)）
+    * course_id（INT(10)）
+    * time（timestamp）
+    * Laravel timestamps（create_at、update_at）
+
+
+# 卡號與學號對照
+
+* cards
+    * ID（INT(10)、AI、PK）
+    * NID（INT(10)）
+    * card_number（VARCHAR(20)）
+    * Laravel timestamps（create_at、update_at）
