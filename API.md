@@ -34,7 +34,7 @@ Should be exist in each api method
 ## 活動管理 (包含社課)
 | URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
 | --------------------------- | -------- | ------------------------------------- | ----------------------|
-| /api/list-event             |          | (Time, Name, EID)/(Failed)            | 列出活動               |
+| /api/list-events            |          | (Time, Name, EID)/(Failed)            | 列出活動               |
 | /api/get-event-data         | EID      | (Time, Name, Category, Work)/(Failed) | 取得活動資料           |
 | /api/get-event-participant  | EID      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
 
