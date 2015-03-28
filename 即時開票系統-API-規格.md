@@ -5,8 +5,8 @@ http GET request ，回傳JSON格式。
 ```
 http://api.url/path/?action=1
 ```
-action的值是各個投開票所的代號，八個的話，從 1 開始到 8，
-action = 0 的話，回傳各個開票所的總和
+* action的值是各個投開票所的代號，八個的話，從 1 開始到 8
+* action = 0 的話，回傳各個開票所的總和
 
 ##JSON格式
 
