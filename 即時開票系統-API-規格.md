@@ -1,5 +1,6 @@
 #API格式
-http GET request ，回傳JSON格式。
+* 使用 http GET method 做 request 
+* 回傳JSON格式。
 
 ##http GET request 參數
 ```
