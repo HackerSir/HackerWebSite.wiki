@@ -56,7 +56,7 @@
     * number（INT(10)）
     * job（VARCHAR(20)）
     * name（VARCHAR(20)）
-    * grade（VARCHAR(20)）
+    * department（VARCHAR(20)）
     * class（VARCHAR(20)）
     * type（VARCHAR(20)）
     * Laravel timestamps（create_at、update_at）
