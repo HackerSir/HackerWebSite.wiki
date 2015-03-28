@@ -35,5 +35,5 @@ http://api.url/path/?action=1
     {"name": "資工會長", "labels": ["廢票", "份民"] , "votes": [9, 8]},
     {"name": "國貿會長", "labels": ["廢票", "水勾鈣", "蓮剩文"] , "votes": [99, 2, 123]}
   ]
-]
+}
 ```
