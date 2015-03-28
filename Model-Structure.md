@@ -68,6 +68,6 @@
 * votes
     * ID（INT(10)、AI、PK）
     * candidate_id（INT）
-    * booths_id（INT）
+    * booth_id（INT）
     * count（INT）
     * Laravel timestamps（create_at、update_at）
