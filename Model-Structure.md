@@ -47,3 +47,26 @@
     * NID（INT(10)）
     * card_number（VARCHAR(20)）
     * Laravel timestamps（create_at、update_at）
+
+
+# 學生會會長選舉開票系統
+
+* candidates
+    * ID（INT(10)、AI、PK）
+    * number（INT(10)）
+    * job（VARCHAR(20)）
+    * name（VARCHAR(20)）
+    * grade（VARCHAR(20)）
+    * class（VARCHAR(20)）
+    * type（VARCHAR(20)）
+    * Laravel timestamps（create_at、update_at）
+* booths
+    * ID（INT(10)、AI、PK）
+    * name（VARCHAR(20)）
+    * Laravel timestamps（create_at、update_at）
+* votes
+    * ID（INT(10)、AI、PK）
+    * candidate_id（INT）
+    * booths_id（INT）
+    * count（INT）
+    * Laravel timestamps（create_at、update_at）
