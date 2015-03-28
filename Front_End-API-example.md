@@ -1,7 +1,7 @@
 #API格式
 http GET request ，回傳JSON格式。
 
-##http GET request定義
+##http GET request 參數
 ```
 http://api.url/path/?action=1
 ```
