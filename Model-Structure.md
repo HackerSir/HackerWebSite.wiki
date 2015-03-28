@@ -63,6 +63,7 @@
 * booths
     * ID（INT(10)、AI、PK）
     * name（VARCHAR(20)）
+    * url（VARCHAR(255)）
     * Laravel timestamps（create_at、update_at）
 * votes
     * ID（INT(10)、AI、PK）
