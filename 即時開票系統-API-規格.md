@@ -13,6 +13,7 @@ http://api.url/path/?action=1
 
 * json裡，第一層:
     
+    * name為該投票所的名字
     * votes有幾個物件，代表有幾組長條圖。    
     * url代表影片的網址(嵌入用)
 
@@ -27,6 +28,7 @@ http://api.url/path/?action=1
 
 ```json
 {
+  "name": "第一投票所",
   "url": "http://youtube/....",
   "votes":
   [
