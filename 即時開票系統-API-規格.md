@@ -2,14 +2,18 @@
 * 使用 http GET method 做 request 
 * 回傳JSON格式。
 
+##取得投票所總數
+```
+https://hackersir.info/vote-api/booth-count
+```
 ##http GET request 參數
 ```
 https://hackersir.info/vote-api/votes
-https://hackersir.info/vote-api/votes/1
+https://hackersir.info/vote-api/votes/0
 ...
-https://hackersir.info/vote-api/votes/8
+https://hackersir.info/vote-api/votes/7
 ```
-* 結尾數字是各個投開票所的ID，可在投票所管理頁面找到
+* 結尾數字是各個投開票所的ID，從0依序遞增（如共八個，則為0~7）
 * 不加數字的話，回傳各個開票所的總和
 
 ##JSON格式
