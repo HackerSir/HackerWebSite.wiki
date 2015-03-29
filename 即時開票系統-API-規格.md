@@ -10,8 +10,8 @@ https://hackersir.info/vote-api/booth
 ```json
 { "0": "黑黑投票所", "1": "小當家投票所" }
 ````
-key: 投票所ID
-value: 投票所名字
+* key: 投票所ID
+* value: 投票所名字
 
 
 ##http GET request 參數
