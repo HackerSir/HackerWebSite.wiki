@@ -2,10 +2,18 @@
 * 使用 http GET method 做 request 
 * 回傳JSON格式。
 
-##取得投票所總數
+##取得投票所
 ```
-https://hackersir.info/vote-api/booth-count
+https://hackersir.info/vote-api/booth
 ```
+###JSON格式
+```json
+{ "0": "黑黑投票所", "1": "小當家投票所" }
+````
+key: 投票所ID
+value: 投票所名字
+
+
 ##http GET request 參數
 ```
 https://hackersir.info/vote-api/votes
