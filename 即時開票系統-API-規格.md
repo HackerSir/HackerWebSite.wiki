@@ -4,10 +4,13 @@
 
 ##http GET request 參數
 ```
-http://api.url/path/?action=1
+https://hackersir.info/vote-api/votes
+https://hackersir.info/vote-api/votes/1
+...
+https://hackersir.info/vote-api/votes/8
 ```
-* action的值是各個投開票所的代號，八個的話，從 1 開始到 8
-* action = 0 的話，回傳各個開票所的總和
+* 結尾數字是各個投開票所的ID，可在投票所管理頁面找到
+* 不加數字的話，回傳各個開票所的總和
 
 ##JSON格式
 
