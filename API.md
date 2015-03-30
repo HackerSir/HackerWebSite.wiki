@@ -40,25 +40,25 @@ Should be exist in each api method
 
 
 ## 使用者資料
-| URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
-| ------------------- | -------- | -------------------------------- | ----------------------|
-| /api/list-users     | 　       | (NID, CID)/(Failed) 　    | 列出用戶               |
-| /api/bind-nid       | nid, cid| (Success)/(Failed)               | NID及卡號配對          |
-| /api/get-nid        | cid      | (NID)/(Failed)                   | 取得對應的NID          |
-| /api/get-cid        | nid      | (CID)/(Failed)                   | 取得對應的CID          |
+|| URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
+|---| ------------------- | -------- | -------------------------------- | ----------------------|
+|✔| /api/list-users     | 　       | (NID, CID)/(Failed) 　    | 列出用戶               |
+|✔| /api/bind-nid       | nid, cid| (Success)/(Failed)               | NID及卡號配對          |
+|✔| /api/get-nid        | cid      | (NID)/(Failed)                   | 取得對應的NID          |
+|✔| /api/get-cid        | nid      | (CID)/(Failed)                   | 取得對應的CID          |
 
 
 ## 活動管理 (包含社課)
-| URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
-| --------------------------- | -------- | ------------------------------------- | ----------------------|
-| /api/list-events            |          | (Time, Name, EID)/(Failed)            | 列出活動               |
-| /api/get-event-data         | eid      | (Time, Name, Category, Work)/(Failed) | 取得活動資料           |
-| /api/get-event-participant  | eid      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
+|| URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
+|---| --------------------------- | -------- | ------------------------------------- | ----------------------|
+|✔| /api/list-events            |          | (Time, Name, EID)/(Failed)            | 列出活動               |
+|✔| /api/get-event-data         | eid      | (Time, Name, Category, Work)/(Failed) | 取得活動資料           |
+|✔| /api/get-event-participant  | eid      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
 
 ## 活動簽到
-| URL                 |   Argv               |   Return              |      Description      |
-| ------------------- | -------------------- | --------------------- | ----------------------|
-| /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
+|| URL                 |   Argv               |   Return              |      Description      |
+|---| ------------------- | -------------------- | --------------------- | ----------------------|
+|| /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
 
 
 ## 投票系統
