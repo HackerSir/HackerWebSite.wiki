@@ -2,13 +2,30 @@
 Should be exist in each api method
 ```
 {
-    "status": int (reference to the following table)
-    "message": string (if status code cannot explain status in detail, here is more detail message)
+    "status": int (reference to the following table),
+    "message": string (if status code cannot explain status in detail, here is more detail message),
     ...
     (other information returned by each api)
     ...
 }
 ```
+
+## 參數
+呼叫API時，可選擇以get或post的key-value或json傳遞參數  
+`token`為所有API皆需要之參數  
+
+如呼叫`/api/get-nid`，可傳送以下json至API
+```json
+{
+    "token": "put_token_here",
+    "cid": "put_cid_here"
+}
+```
+
+注意參數名稱大小寫：
+- ID類型為全小寫，如`nid`、`cid`、`eid`
+- 其餘採小寫開頭駝峰命名法，如`eventParticipantList`
+
 
 ## Status Code (In Json)
 | Code      |        Description                            |
@@ -26,28 +43,28 @@ Should be exist in each api method
 | URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
 | ------------------- | -------- | -------------------------------- | ----------------------|
 | /api/list-users     | 　       | (NID, CID)/(Failed) 　    | 列出用戶               |
-| /api/bind-nid       | NID, CID | (Success)/(Failed)               | NID及卡號配對          |
-| /api/get-nid        | CID      | (NID)/(Failed)                   | 取得對應的NID          |
-| /api/get-cid        | NID      | (CID)/(Failed)                   | 取得對應的CID          |
+| /api/bind-nid       | nid, cid| (Success)/(Failed)               | NID及卡號配對          |
+| /api/get-nid        | cid      | (NID)/(Failed)                   | 取得對應的NID          |
+| /api/get-cid        | nid      | (CID)/(Failed)                   | 取得對應的CID          |
 
 
 ## 活動管理 (包含社課)
 | URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
 | --------------------------- | -------- | ------------------------------------- | ----------------------|
 | /api/list-events            |          | (Time, Name, EID)/(Failed)            | 列出活動               |
-| /api/get-event-data         | EID      | (Time, Name, Category, Work)/(Failed) | 取得活動資料           |
-| /api/get-event-participant  | EID      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
+| /api/get-event-data         | eid      | (Time, Name, Category, Work)/(Failed) | 取得活動資料           |
+| /api/get-event-participant  | eid      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
 
 ## 活動簽到
 | URL                 |   Argv               |   Return              |      Description      |
 | ------------------- | -------------------- | --------------------- | ----------------------|
-| /api/check-in       | EventParticipantList | (Success)/(Failed)    | 簽到                  |
+| /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
 
 
 ## 投票系統
 | URL                 |   Argv               |   Return              |      Description      |
 | ------------------- | -------------------- | --------------------- | ----------------------|
-| /api/vote           | NID, Option          | (Success)/(Failed)    | 投票 (考慮中)          |
+| /api/vote           | nid, option          | (Success)/(Failed)    | 投票 (考慮中)          |
 ***
 
 ## 已廢棄 (總之下面這邊先當作沒看到)
