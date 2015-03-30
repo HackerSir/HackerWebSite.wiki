@@ -29,8 +29,11 @@
 * courses
     * ID（INT(10)、AI、PK）
     * time（timestamp）
+    * location（VARCHAR(20)）
     * subject（VARCHAR(100)）
     * lecturer（VARCHAR(100)）
+    * info（TEXT）
+    * link（TEXT）
     * Laravel timestamps（create_at、update_at）
 * signins
     * ID（INT(10)、AI、PK）
