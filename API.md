@@ -17,7 +17,7 @@ Should be exist in each api method
 | 1         | Permission Denied (Wrong Token?)              |
 | 2         | Arguments Error (Too many, less or Not Equal) |
 | 3         | Check In/Out Failed (Not Member or No NID)    |
-| 4         | Pair Failed (Same NID/CID or Not Member)      |
+| 4         | Bind Failed (Same NID/CID or Not Member)      |
 | 5         | Data Not Found (Not Member or no event)       |
 | -1        | No Respone (Server is busy?)                  |
 
