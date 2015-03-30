@@ -54,7 +54,7 @@ Should be exist in each api method
 || URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
 |---| --------------------------- | -------- | ------------------------------------- | ----------------------|
 |✔| /api/list-events            |          | (Time, Name, EID)/(Failed)            | 列出活動               |
-|✔| /api/get-event-data         | eid      | (Time, Name, Category, Work)/(Failed) | 取得活動資料           |
+|✔| /api/get-event-data         | eid      | (Time, Name, Category)/(Failed) | 取得活動資料           |
 |✔| /api/get-event-participant  | eid      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
 
 ## 活動簽到
