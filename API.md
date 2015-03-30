@@ -9,9 +9,11 @@ Should be exist in each api method
     ...
 }
 ```
+注意：若API為`列出清單`之類的請求，無資料時，會回傳空的清單，而非錯誤
 
 ## 參數
 呼叫API時，可選擇以get或post的key-value或json傳遞參數  
+（也可以混用，如以get傳遞token，再以post傳遞其他參數包成的json）  
 `token`為所有API皆需要之參數  
 
 如呼叫`/api/get-nid`，可傳送以下json至API
