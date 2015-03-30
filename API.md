@@ -44,18 +44,18 @@ Should be exist in each api method
 ## 使用者資料
 || URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
 |---| ------------------- | -------- | -------------------------------- | ----------------------|
-|✔| /api/list-users     | 　       | (NID, CID)/(Failed) 　    | 列出用戶               |
+|✔| /api/list-users     | 　       | [(nid, cid)]/(Failed) 　    | 列出用戶               |
 |✔| /api/bind-nid       | nid, cid| (Success)/(Failed)               | NID及卡號配對          |
-|✔| /api/get-nid        | cid      | (NID)/(Failed)                   | 取得對應的NID          |
-|✔| /api/get-cid        | nid      | (CID)/(Failed)                   | 取得對應的CID          |
+|✔| /api/get-nid        | cid      | (nid)/(Failed)                   | 取得對應的NID          |
+|✔| /api/get-cid        | nid      | (cid)/(Failed)                   | 取得對應的CID          |
 
 
 ## 活動管理 (包含社課)
 || URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
 |---| --------------------------- | -------- | ------------------------------------- | ----------------------|
-|✔| /api/list-events            |          | (Time, Name, EID)/(Failed)            | 列出活動               |
-|✔| /api/get-event-data         | eid      | (Time, Name, Category)/(Failed) | 取得活動資料           |
-|✔| /api/get-event-participant  | eid      | (Time, Name, Participants)/(Failed)   | 取得活動參與者列表      |
+|✔| /api/list-events            |          | [(eid, time, name)]/(Failed)            | 列出活動               |
+|✔| /api/get-event-data         | eid      | (time, name, *category*)/(Failed) | 取得活動資料           |
+|✔| /api/get-event-participant  | eid      | (time, name, *participants*)/(Failed)   | 取得活動參與者列表      |
 
 ## 活動簽到
 || URL                 |   Argv               |   Return              |      Description      |
