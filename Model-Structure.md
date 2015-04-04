@@ -49,6 +49,8 @@
     * ID（INT(10)、AI、PK）
     * NID（INT(10)）
     * card_number（VARCHAR(20)）
+    * name（VARCHAR(20)）
+    * grade（VARCHAR(20)）
     * Laravel timestamps（create_at、update_at）
 
 
