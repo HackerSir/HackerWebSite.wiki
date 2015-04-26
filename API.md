@@ -62,6 +62,11 @@ Should be exist in each api method
 |---| ------------------- | -------------------- | --------------------- | ----------------------|
 || /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
 
+## 登入取得API token
+|| URL                 |   Argv               |   Return              |      Description      |
+|---| ------------------- | -------------------- | --------------------- | ----------------------|
+|| /api/get-token       | username, password | (token)/(Failed)    | 取得token                  |
+
 
 ## 投票系統
 | URL                 |   Argv               |   Return              |      Description      |
