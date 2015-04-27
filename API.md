@@ -1,5 +1,5 @@
-## Basic Json Response Format 
-Should be exist in each api method
+##基本的JSON回應格式 
+每個API method都應該要有
 ```
 {
     "status": int (reference to the following table),
@@ -9,12 +9,16 @@ Should be exist in each api method
     ...
 }
 ```
-注意：若API為`列出清單`之類的請求，無資料時，會回傳空的清單，而非錯誤
+**注意：若API為`列出清單`之類的請求，如果系統無資料的話，會回傳空的清單**
+**這並非錯誤喔 >.^~**
 
 ## 參數
-呼叫API時，可選擇以get或post的key-value或json傳遞參數  
-（也可以混用，如以get傳遞token，再以post傳遞其他參數包成的json）  
-`token`為所有API皆需要之參數  
+呼叫API時，可以用 
+-HTTP GET
+-HTTP POST
+的key-value或json傳遞參數
+（也可以混用，如以get傳遞token，再以post傳遞其他參數包成的json）
+**`token`為所有API皆需要之參數**
 
 如呼叫`/api/get-nid`，可傳送以下json至API
 ```json
