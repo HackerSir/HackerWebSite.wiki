@@ -41,6 +41,36 @@
 2. cid -> 卡片ID
 3. eid -> 活動ID
 
+## API回傳範例
+```json
+{
+    "status":0,
+    "message":"Success",
+    "data":[
+        {
+            "eid":"1",
+            "time":"2015-03-10 19:00:00",
+            "name":"\u8acb\u554f\u60a8\u4eca\u5929\u8981\u4f86\u9edePython\u55ce\uff1fDay 1"
+        },
+        {
+            "eid":"2",
+            "time":"2015-03-17 19:00:00",
+            "name":"\u8acb\u554f\u60a8\u4eca\u5929\u8981\u4f86\u9edePython\u55ce\uff1fDay 2"
+        },
+        {
+            "eid":"3",
+            "time":"2015-03-24 19:00:00",
+            "name":"\u8acb\u554f\u60a8\u4eca\u5929\u8981\u4f86\u9edePython\u55ce\uff1fDay 3"
+        },
+        {
+            "eid":"4",
+            "time":"2015-03-31 19:00:00",
+            "name":"\u8acb\u554f\u60a8\u4eca\u5929\u8981\u4f86\u9edePython\u55ce\uff1fDay 4"
+        }
+    ]
+}
+```
+
 ## Status Code (In Json)
 | Code      |        Description                            |
 | :-------: | --------------------------------------------- |
