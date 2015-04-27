@@ -21,6 +21,7 @@
 的key-value或json傳遞參數
 
 （也可以混用，如以get傳遞token，再以post傳遞其他參數包成的json）
+
 **`token`為所有API皆需要之參數**
 
 如呼叫`/api/get-nid`，可傳送以下json至API
