@@ -13,33 +13,7 @@
 
 - **這並非錯誤喔 >.^~**
 
-## 參數
-呼叫API時，可以用 
-- HTTP GET
-- HTTP POST
-
-的key-value或json傳遞參數
-
-（也可以混用，如以get傳遞token，再以post傳遞其他參數包成的json）
-
-**`token`為所有API皆需要之參數**
-
-如呼叫`/api/get-nid`，可傳送以下json至API
-```json
-{
-    "token": "put_token_here",
-    "cid": "put_cid_here"
-}
-```
-
-注意參數名稱大小寫：
-- ID類型為全小寫，如`nid`、`cid`、`eid`
-- 其餘採小寫開頭駝峰命名法，如`eventParticipantList`
-
-## 名詞解釋
-1. nid -> NID(恩)
-2. cid -> 卡片ID
-3. eid -> 活動ID
+## 範例
 
 ## API回傳範例
 ```json
@@ -70,6 +44,34 @@
     ]
 }
 ```
+
+## 參數
+呼叫API時，可以用 
+- HTTP GET
+- HTTP POST
+
+的key-value或json傳遞參數
+
+（也可以混用，如以get傳遞token，再以post傳遞其他參數包成的json）
+
+**`token`為所有API皆需要之參數**
+
+如呼叫`/api/get-nid`，可傳送以下json至API
+```json
+{
+    "token": "put_token_here",
+    "cid": "put_cid_here"
+}
+```
+
+注意參數名稱大小寫：
+- ID類型為全小寫，如`nid`、`cid`、`eid`
+- 其餘採小寫開頭駝峰命名法，如`eventParticipantList`
+
+## 名詞解釋
+1. nid -> NID(恩)
+2. cid -> 卡片ID
+3. eid -> 活動ID
 
 ## Status Code (In Json)
 | Code      |        Description                            |
