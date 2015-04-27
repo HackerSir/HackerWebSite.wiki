@@ -35,6 +35,10 @@
 - ID類型為全小寫，如`nid`、`cid`、`eid`
 - 其餘採小寫開頭駝峰命名法，如`eventParticipantList`
 
+## 名詞解釋
+1. nid -> NID(恩)
+2. cid -> 卡片ID
+3. eid -> 活動ID
 
 ## Status Code (In Json)
 | Code      |        Description                            |
@@ -59,14 +63,14 @@
 
 ## 活動管理 (包含社課)
 |做好了| URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
-|---| --------------------------- | -------- | ------------------------------------- | ----------------------|
+|----| --------------------------- | -------- | ------------------------------------- | ----------------------|
 |✔| /api/list-events            |          | [(eid, time, name)]/(Failed)            | 列出活動               |
 |✔| /api/get-event-data         | eid      | (time, name, *category*)/(Failed) | 取得活動資料           |
 |✔| /api/get-event-participant  | eid      | (time, name, *participants*)/(Failed)   | 取得活動參與者列表      |
 
 ## 活動簽到
 |做好了| URL                 |   Argv               |   Return              |      Description      |
-|----| ------------------- | -------------------- | --------------------- | ----------------------|
+|---| ------------------- | -------------------- | --------------------- | ----------------------|
 || /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
 
 ## 登入取得API token
