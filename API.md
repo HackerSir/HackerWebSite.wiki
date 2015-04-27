@@ -90,6 +90,7 @@
 |✔| /api/bind-nid       | nid, cid| (Success)/(Failed)               | NID及卡號配對          |
 |✔| /api/get-nid        | cid      | (nid)/(Failed)                   | 取得對應的NID          |
 |✔| /api/get-cid        | nid      | (cid)/(Failed)                   | 取得對應的CID          |
+|| /api/get-userdata   | nid      | (userdata)/(Failed)                   | 取得用戶資料(同網頁端的用戶資料頁面) |
 
 
 ## 活動管理 (包含社課)
@@ -113,7 +114,7 @@
 ## 投票系統
 |做好了| URL                 |   Argv               |   Return              |      Description      |
 |----| ------------------- | -------------------- | --------------------- | ----------------------|
-|| /api/vote           | nid, option          | (Success)/(Failed)    | 投票 (考慮中)          |
+|| /api/vote-queue           | cid          | (Success)/(Failed)    | 將卡號對應的用戶加入投票佇列   |
 ***
 
 ## 已廢棄 (總之下面這邊先當作沒看到)
