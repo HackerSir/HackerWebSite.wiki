@@ -49,7 +49,7 @@
 
 
 ## 使用者資料
-|| URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
+|做好了| URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
 |---| ------------------- | -------- | -------------------------------- | ----------------------|
 |✔| /api/list-users     | 　       | [(nid, cid)]/(Failed) 　    | 列出用戶               |
 |✔| /api/bind-nid       | nid, cid| (Success)/(Failed)               | NID及卡號配對          |
@@ -58,27 +58,27 @@
 
 
 ## 活動管理 (包含社課)
-|| URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
+|做好了| URL                         |   Argv   |  Return(Success/Failed)               |      Description      |
 |---| --------------------------- | -------- | ------------------------------------- | ----------------------|
 |✔| /api/list-events            |          | [(eid, time, name)]/(Failed)            | 列出活動               |
 |✔| /api/get-event-data         | eid      | (time, name, *category*)/(Failed) | 取得活動資料           |
 |✔| /api/get-event-participant  | eid      | (time, name, *participants*)/(Failed)   | 取得活動參與者列表      |
 
 ## 活動簽到
-|| URL                 |   Argv               |   Return              |      Description      |
+|做好了| URL                 |   Argv               |   Return              |      Description      |
 |---| ------------------- | -------------------- | --------------------- | ----------------------|
 || /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
 
 ## 登入取得API token
-|| URL                 |   Argv               |   Return              |      Description      |
+|做好了| URL                 |   Argv               |   Return              |      Description      |
 |---| ------------------- | -------------------- | --------------------- | ----------------------|
 || /api/get-token       | username, password | (token)/(Failed)    | 取得token                  |
 
 
 ## 投票系統
-| URL                 |   Argv               |   Return              |      Description      |
-| ------------------- | -------------------- | --------------------- | ----------------------|
-| /api/vote           | nid, option          | (Success)/(Failed)    | 投票 (考慮中)          |
+|做好了| URL                 |   Argv               |   Return              |      Description      |
+|| ------------------- | -------------------- | --------------------- | ----------------------|
+|| /api/vote           | nid, option          | (Success)/(Failed)    | 投票 (考慮中)          |
 ***
 
 ## 已廢棄 (總之下面這邊先當作沒看到)
