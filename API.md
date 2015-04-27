@@ -102,7 +102,7 @@
 ## 活動簽到
 |做好了| URL                 |   Argv               |   Return              |      Description      |
 |---| ------------------- | -------------------- | --------------------- | ----------------------|
-|| /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
+|[Issue傳送門](https://github.com/HackerSir/HackerWebSite/issues/42)| /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
 
 ## 登入取得API token
 |做好了| URL                 |   Argv               |   Return              |      Description      |
