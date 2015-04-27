@@ -41,11 +41,11 @@
     * course_id（INT(10)）
     * time（timestamp）
     * Laravel timestamps（create_at、update_at）
-* token
+* tokens
     * ID（INT(10)、AI、PK）
     * user_id（INT(10)）
     * token（VARCHAR(20)）
-    * deadtime（timestamp）
+    * deadline（timestamp）
     * Laravel timestamps（create_at、update_at）
 
 # 卡號與學號對照
