@@ -108,7 +108,7 @@
 ## 登入取得API token
 |做好了| URL                 |   Argv               |   Return              |      Description      |
 |----------| ------------------- | -------------------- | --------------------- | ----------------------|
-|[Issue傳送門](https://github.com/HackerSir/HackerWebSite/issues/42)| /api/get-token       | username, password | (token)/(Failed)    | 取得token                  |
+|✔| /api/get-token       | username, password | (token)/(Failed)    | 取得token                  |
 
 
 ## 投票系統
