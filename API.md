@@ -80,6 +80,7 @@
 | 3         | Check In/Out Failed (Not Member or No NID)    |
 | 4         | Bind Failed (Same NID/CID or Not Member)      |
 | 5         | Data Not Found (Not Member or no event)       |
+| 6         | Not Match                                     |
 | -1        | No Respone (Server is busy?)                  |
 
 
