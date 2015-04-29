@@ -86,11 +86,11 @@
 ## 卡片資料
 |做好了| URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
 |---| ------------------- | -------- | -------------------------------- | ----------------------|
-|✔| /api/list-cards     | 　       | [(nid, cid)]/(Failed) 　    | 列出用戶               |
+|✔| /api/list-cards     | 　       | [(nid, cid)]/(Failed) 　    | 列出卡片               |
 |✔| /api/bind-nid       | nid, cid| (Success)/(Failed)               | NID及卡號配對          |
 |✔| /api/get-nid        | cid      | (nid)/(Failed)                   | 取得對應的NID          |
 |✔| /api/get-cid        | nid      | (cid)/(Failed)                   | 取得對應的CID          |
-|| /api/get-carddata   | nid      | (carddata)/(Failed)                   | 取得用戶資料(同網頁端的用戶資料頁面) |
+|| /api/get-carddata   | nid or cid     | (carddata)/(Failed)                   | 取得卡片資料(同網頁端的卡片清單頁面) |
 
 
 ## 活動管理 (包含社課)
