@@ -90,7 +90,7 @@
 |✔| /api/bind-nid       | nid, cid| (Success)/(Failed)               | NID及卡號配對          |
 |✔| /api/get-nid        | cid      | (nid)/(Failed)                   | 取得對應的NID          |
 |✔| /api/get-cid        | nid      | (cid)/(Failed)                   | 取得對應的CID          |
-|| /api/get-carddata   | nid or cid     | (carddata)/(Failed)                   | 取得卡片資料(同網頁端的卡片清單頁面) |
+|| /api/get-card-data   | nid or cid     | (card data)/(Failed)                   | 取得卡片資料(同網頁端的卡片清單頁面) |
 
 
 ## 活動管理 (包含社課)
