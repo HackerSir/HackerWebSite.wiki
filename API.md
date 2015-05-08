@@ -87,7 +87,7 @@
 ## 卡片資料
 |做好了| URL                 |   Argv   |   Return(Success/Failed)         |      Description      |
 |---| ------------------- | -------- | -------------------------------- | ----------------------|
-|✔| /api/list-cards     | 　       | [(nid, cid)]/(Failed) 　    | 列出卡片               |
+|✔| /api/list-cards     | [timeOnly=false]　       | [(nid, cid)],timestamp/(Failed) 　    | 列出卡片(若timeOnly為true，則只顯示最新版本時間戳)               |
 |✔| /api/bind-nid       | nid, cid| (Success)/(Failed)               | NID及卡號配對          |
 |✔| /api/get-nid        | cid      | (nid)/(Failed)                   | 取得對應的NID          |
 |✔| /api/get-cid        | nid      | (cid)/(Failed)                   | 取得對應的CID          |
