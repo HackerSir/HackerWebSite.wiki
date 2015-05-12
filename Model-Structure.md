@@ -31,6 +31,7 @@
     * time（timestamp）
     * location（VARCHAR(20)）
     * subject（VARCHAR(100)）
+    * desc（VARCHAR(100)）
     * lecturer（VARCHAR(100)）
     * info（TEXT）
     * link（TEXT）
