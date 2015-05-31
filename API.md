@@ -104,7 +104,34 @@
 ## 活動簽到
 |做好了| URL                 |   Argv               |   Return              |      Description      |
 |----------| ------------------- | -------------------- | --------------------- | ----------------------|
-|| /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
+|✔| /api/check-in       | eventParticipantList | (Success)/(Failed)    | 簽到                  |
+eventParticipantList格式  
+說明
+- eid：活動編號
+- attendee：參與者（物件陣列，每項包含nid、time。此項目細節出錯直接略過，不噴錯）
+  - nid：簽到者NID（無卡片資料或重複簽到者，直接自動跳過）
+  - time：簽到時間（Unix Timestamp，缺少、格式錯誤或無效者，自動填上當前時間）
+
+範例
+```json
+{
+  "eid": "5566",
+  "attendee": [
+    {
+      "nid": "D0000000",
+      "time": 123123123
+    },
+    {
+      "nid": "D0000001",
+      "time": 123123321
+    },
+    {
+      "nid": "D0000002",
+      "time": 123123111
+    }
+  ]
+}
+```
 
 ## 登入取得API token
 |做好了| URL                 |   Argv               |   Return              |      Description      |
