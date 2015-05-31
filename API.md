@@ -44,11 +44,10 @@
 ```
 
 ## 參數
-呼叫API時，可以用 
-- HTTP GET
-- HTTP POST
-
-的key-value或json傳遞參數
+呼叫API時，可以用以下方式傳遞參數
+- HTTP GET的key-value
+- HTTP POST的key-value
+- HTTP POST的json
 
 （也可以混用，如以get傳遞token，再以post傳遞其他參數包成的json）
 
