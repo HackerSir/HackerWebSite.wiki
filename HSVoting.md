@@ -32,8 +32,8 @@ Waiting......
     * close_time（timestamp）
     * location（VARCHAR(20)）
     * subject（VARCHAR(100)）
-    * description（TEXT）
-    * creater（card_id, UNSIGNED_INT）
+    * info（TEXT）
+    * creator（card_id, UNSIGNED_INT）
     * watcher（card_id, UNSIGNED_INT） 
     * Laravel timestamps（create_at、update_at）
 
