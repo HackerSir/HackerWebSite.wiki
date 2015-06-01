@@ -55,7 +55,7 @@ Waiting......
 * vote_selections
     * ID（INT(10)、AI、PK）
     * vote_event_id（UNSIGNED_INT）
-    * card_id（UNSIGNED_INT）
+    * card_id（UNSIGNED_INT, Nullable）
     * Laravel (timestamps（create_at、update_at）)
 
 ## Known Issue 
