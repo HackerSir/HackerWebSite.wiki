@@ -69,6 +69,7 @@
 1. nid -> NID(恩)
 2. cid -> 卡片ID
 3. eid -> 活動ID
+4. vid -> 投票ID
 
 ## Status Code (In Json)
 | Code      |        Description                            |
@@ -139,9 +140,25 @@
 
 
 ## 投票系統
-|做好了| URL                 |   Argv               |   Return              |      Description      |
-|----| ------------------- | -------------------- | --------------------- | ----------------------|
-|| /api/add-vote-queue           | cid          | (Success)/(Failed)    | 將卡號對應的用戶加入投票佇列   |
+| Done | URL                 |   Argv               |   Return              |      Description      |
+|:----:| :-----------------: | -------------------- | --------------------- | ----------------------|
+|      | /api/add-vote-list  | vote-user            | (Success)/(Failed)    | 將卡號對應的用戶加入投票佇列   |
+
+###vote-user格式
+####說明
+- vid：投票編號
+- nid：簽到者NID（無卡片資料或重複簽到者，直接自動跳過）
+
+
+####範例
+```json
+{
+  "vid": "5566",
+  "nid": "D0000000"
+}
+```
+
+
 ***
 
 ## 已廢棄 (總之下面這邊先當作沒看到)
