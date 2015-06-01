@@ -50,7 +50,7 @@ Waiting......
     * ballot_id（VARCHAR(64)） (hash(NID+create_at)+salt)
     * vote_event_id（UNSIGNED_INT）
     * vote_selection_id（UNSIGNED_INT）
-    * <del>Laravel (timestamps（create_at、update_at）)</de> <pre>(為避免被比對)</pre>
+    * <del>Laravel (timestamps（create_at、update_at）)</de> 
 
 * vote_selections
     * ID（INT(10)、AI、PK）
