@@ -1,5 +1,9 @@
 ## Manual
 ### 管理員
+Waiting......
+
+### 投票人
+Waiting......
 
 
 ## Feature
