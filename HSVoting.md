@@ -56,6 +56,7 @@ Waiting......
     * ID（INT(10)、AI、PK）
     * vote_event_id（UNSIGNED_INT）
     * card_id（UNSIGNED_INT, Nullable）
+    * alt_text (VARCHAR(100), Be Used when card_id is Null)
     * Laravel (timestamps（create_at、update_at）)
 
 ## Known Issue 
