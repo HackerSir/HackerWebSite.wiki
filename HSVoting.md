@@ -49,10 +49,10 @@ Waiting......
     * ID（INT(10)、AI、PK）
     * ballot_id（VARCHAR(64)） (hash(NID+create_at)+salt)
     * vote_event_id（UNSIGNED_INT）
-    * vote_seclection_id（UNSIGNED_INT）
+    * vote_selection_id（UNSIGNED_INT）
     * Laravel (timestamps（create_at、update_at）)
 
-* vote_selctions
+* vote_selections
     * ID（INT(10)、AI、PK）
     * vote_event_id（UNSIGNED_INT）
     * card_id（UNSIGNED_INT）
