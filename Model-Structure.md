@@ -48,6 +48,13 @@
     * token（VARCHAR(20)）
     * deadline（timestamp）
     * Laravel timestamps（create_at、update_at）
+* announcements
+    * ID（INT(10)、AI、PK）
+    * title（VARCHAR(100)）
+    * start_time（timestamp）
+    * end_time（timestamp）
+    * message（TEXT）
+    * Laravel timestamps（create_at、update_at）
 
 # 卡號與學號對照
 
