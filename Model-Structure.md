@@ -82,3 +82,33 @@
     * booth_id（INT）
     * count（INT）
     * Laravel timestamps（create_at、update_at）
+
+# 電子投票
+
+* vote_events
+    * ID（INT(10)、AI、PK）
+    * open_time（timestamp）
+    * close_time（timestamp）
+    * location（VARCHAR(20)）
+    * subject（VARCHAR(100)）
+    * info（TEXT）
+    * creator（INT(10)）
+    * watcher（INT(10)）
+    * Laravel timestamps（create_at、update_at）
+* vote_users
+    * ID（INT(10)、AI、PK）
+    * card_id（INT(10)）
+    * vote_event_id（INT(10)）
+    * check_in_time（timestamp）
+    * voted（TINYINT）
+    * Laravel timestamps（create_at、update_at）
+* vote_ballots
+    * id（VARCHER(64)、PK）
+    * vote_event_id（INT(10)）
+    * vote_selection_id（INT(10)）
+* vote_selections
+    * ID（INT(10)、AI、PK）
+    * vote_event_id（INT(10)）
+    * card_id（INT(10)）
+    * alt_text（VARCHER(100)）
+    * Laravel timestamps（create_at、update_at）
